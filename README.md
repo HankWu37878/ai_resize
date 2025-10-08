@@ -205,23 +205,6 @@ The system uses multiple contextual clues for intelligent sizing:
    - Check internet connection and disk space
    - Models cached in `data/models_cache/`
 
-## 🎨 Advanced Usage
-
-### Custom Blend Modes
-```python
-# In image_compositor.py
-composite = compositor.create_composite(
-    environment_image, object_image, placement_point, 
-    scale_factor, blend_mode='shadow'  # 'smart', 'shadow', 'simple'
-)
-```
-
-### Batch Processing
-The pipeline can be extended for batch processing multiple objects or environments.
-
-### API Integration
-Individual modules can be used independently for custom applications.
-
 ## 📝 Example Analysis Output
 
 ```json
@@ -242,18 +225,6 @@ Individual modules can be used independently for custom applications.
   }
 }
 ```
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Add tests if applicable
-5. Submit a pull request
-
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
 
 ## 🙏 Acknowledgments
 
